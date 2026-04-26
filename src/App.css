@@ -24,7 +24,8 @@ body, html {
   left: 0;
   width: 100vw;
   height: 100vh;
-  background-image: url('./pics/galaxy.gif');
+  /* FIXED PATH: Tinanggal ang dot sa simula */
+  background-image: url('/pics/galaxy.gif');
   background-size: cover;
   background-position: center;
   display: flex;
@@ -70,13 +71,15 @@ body, html {
 }
 
 .App.day {
-  background: url('./pics/day.png') no-repeat center center fixed;
+  /* FIXED PATH: Tinanggal ang dot sa simula */
+  background: url('/pics/day.png') no-repeat center center fixed;
   background-size: cover;
   color: white;
 }
 
 .App.night {
-  background: url('./pics/night.png') no-repeat center center fixed;
+  /* FIXED PATH: Tinanggal ang dot sa simula */
+  background: url('/pics/night.png') no-repeat center center fixed;
   background-size: cover;
   color: #FFCC00;
 }
@@ -129,8 +132,8 @@ nav a:hover { text-shadow: 0 0 10px #FFCC00; }
   width: 95%;
   max-width: 1100px;
   height: 650px;
-  background: rgba(0, 17, 68, 0.85); /* Blue Card Background */
-  border: 2px solid; /* Border color inherited via inline style in JSX */
+  background: rgba(0, 17, 68, 0.85); 
+  border: 2px solid; 
   border-radius: 20px;
   overflow: hidden;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
@@ -244,14 +247,13 @@ nav a:hover { text-shadow: 0 0 10px #FFCC00; }
   opacity: 0.7;
 }
 
-/* Back Button (Mobile Only) */
 .back-btn {
   background: transparent;
   border: none;
   font-size: 1.5rem;
   cursor: pointer;
   margin-right: 10px;
-  display: none; /* Hidden by default on Desktop */
+  display: none; 
 }
 
 /* Messages Area */
